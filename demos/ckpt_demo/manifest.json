@@ -1,0 +1,1437 @@
+{
+  "save_world_size": 8,
+  "tensors": {
+    "W1": {
+      "axis": 0,
+      "chunks": [
+        {
+          "axis": 0,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 0,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 0,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 0,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 1,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              4,
+              6,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 0,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 2,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 0,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 3,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              8,
+              10,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 0,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 4,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 0,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 5,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              11,
+              12,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 0,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 6,
+          "tensor_name": "W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              12,
+              13,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 0,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 7,
+          "tensor_name": "W1"
+        }
+      ],
+      "dtype": "float64",
+      "name": "W1",
+      "shape": [
+        13,
+        10
+      ]
+    },
+    "W2": {
+      "axis": 1,
+      "chunks": [
+        {
+          "axis": 1,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 240,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 0,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 240,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 1,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 240,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 2,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 240,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 3,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 240,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 4,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              5,
+              6,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 5,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 6,
+          "tensor_name": "W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              7,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 0,
+          "offset": 160,
+          "shape": [
+            10,
+            0
+          ],
+          "source_rank": 7,
+          "tensor_name": "W2"
+        }
+      ],
+      "dtype": "float64",
+      "name": "W2",
+      "shape": [
+        10,
+        7
+      ]
+    },
+    "b1": {
+      "axis": null,
+      "chunks": [
+        {
+          "axis": null,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10
+          ],
+          "source_rank": 0,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10
+          ],
+          "source_rank": 1,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10
+          ],
+          "source_rank": 2,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10
+          ],
+          "source_rank": 3,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 160,
+          "shape": [
+            10
+          ],
+          "source_rank": 4,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 80,
+          "shape": [
+            10
+          ],
+          "source_rank": 5,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 80,
+          "shape": [
+            10
+          ],
+          "source_rank": 6,
+          "tensor_name": "b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 80,
+          "shape": [
+            10
+          ],
+          "source_rank": 7,
+          "tensor_name": "b1"
+        }
+      ],
+      "dtype": "float64",
+      "name": "b1",
+      "shape": [
+        10
+      ]
+    },
+    "b2": {
+      "axis": null,
+      "chunks": [
+        {
+          "axis": null,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 320,
+          "shape": [
+            7
+          ],
+          "source_rank": 0,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 320,
+          "shape": [
+            7
+          ],
+          "source_rank": 1,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 320,
+          "shape": [
+            7
+          ],
+          "source_rank": 2,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 320,
+          "shape": [
+            7
+          ],
+          "source_rank": 3,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 320,
+          "shape": [
+            7
+          ],
+          "source_rank": 4,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 240,
+          "shape": [
+            7
+          ],
+          "source_rank": 5,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 240,
+          "shape": [
+            7
+          ],
+          "source_rank": 6,
+          "tensor_name": "b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 160,
+          "shape": [
+            7
+          ],
+          "source_rank": 7,
+          "tensor_name": "b2"
+        }
+      ],
+      "dtype": "float64",
+      "name": "b2",
+      "shape": [
+        7
+      ]
+    },
+    "m_W1": {
+      "axis": 0,
+      "chunks": [
+        {
+          "axis": 0,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 376,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 0,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 376,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 1,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              4,
+              6,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 376,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 2,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              6,
+              8,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 376,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 3,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              8,
+              10,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 160,
+          "offset": 376,
+          "shape": [
+            2,
+            10
+          ],
+          "source_rank": 4,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              10,
+              11,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 296,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 5,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              11,
+              12,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 296,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 6,
+          "tensor_name": "m_W1"
+        },
+        {
+          "axis": 0,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              12,
+              13,
+              1
+            ],
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 216,
+          "shape": [
+            1,
+            10
+          ],
+          "source_rank": 7,
+          "tensor_name": "m_W1"
+        }
+      ],
+      "dtype": "float64",
+      "name": "m_W1",
+      "shape": [
+        13,
+        10
+      ]
+    },
+    "m_W2": {
+      "axis": 1,
+      "chunks": [
+        {
+          "axis": 1,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 616,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 0,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 616,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 1,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              2,
+              3,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 616,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 2,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              3,
+              4,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 616,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 3,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              4,
+              5,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 616,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 4,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              5,
+              6,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 456,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 5,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              6,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 456,
+          "shape": [
+            10,
+            1
+          ],
+          "source_rank": 6,
+          "tensor_name": "m_W2"
+        },
+        {
+          "axis": 1,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ],
+            [
+              7,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 0,
+          "offset": 376,
+          "shape": [
+            10,
+            0
+          ],
+          "source_rank": 7,
+          "tensor_name": "m_W2"
+        }
+      ],
+      "dtype": "float64",
+      "name": "m_W2",
+      "shape": [
+        10,
+        7
+      ]
+    },
+    "m_b1": {
+      "axis": null,
+      "chunks": [
+        {
+          "axis": null,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 536,
+          "shape": [
+            10
+          ],
+          "source_rank": 0,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 536,
+          "shape": [
+            10
+          ],
+          "source_rank": 1,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 536,
+          "shape": [
+            10
+          ],
+          "source_rank": 2,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 536,
+          "shape": [
+            10
+          ],
+          "source_rank": 3,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 536,
+          "shape": [
+            10
+          ],
+          "source_rank": 4,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 376,
+          "shape": [
+            10
+          ],
+          "source_rank": 5,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 376,
+          "shape": [
+            10
+          ],
+          "source_rank": 6,
+          "tensor_name": "m_b1"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              10,
+              1
+            ]
+          ],
+          "nbytes": 80,
+          "offset": 296,
+          "shape": [
+            10
+          ],
+          "source_rank": 7,
+          "tensor_name": "m_b1"
+        }
+      ],
+      "dtype": "float64",
+      "name": "m_b1",
+      "shape": [
+        10
+      ]
+    },
+    "m_b2": {
+      "axis": null,
+      "chunks": [
+        {
+          "axis": null,
+          "file": "shard-rank00000.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 696,
+          "shape": [
+            7
+          ],
+          "source_rank": 0,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00001.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 696,
+          "shape": [
+            7
+          ],
+          "source_rank": 1,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00002.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 696,
+          "shape": [
+            7
+          ],
+          "source_rank": 2,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00003.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 696,
+          "shape": [
+            7
+          ],
+          "source_rank": 3,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00004.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 696,
+          "shape": [
+            7
+          ],
+          "source_rank": 4,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00005.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 536,
+          "shape": [
+            7
+          ],
+          "source_rank": 5,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00006.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 536,
+          "shape": [
+            7
+          ],
+          "source_rank": 6,
+          "tensor_name": "m_b2"
+        },
+        {
+          "axis": null,
+          "file": "shard-rank00007.npyraw",
+          "global_slice": [
+            [
+              0,
+              7,
+              1
+            ]
+          ],
+          "nbytes": 56,
+          "offset": 376,
+          "shape": [
+            7
+          ],
+          "source_rank": 7,
+          "tensor_name": "m_b2"
+        }
+      ],
+      "dtype": "float64",
+      "name": "m_b2",
+      "shape": [
+        7
+      ]
+    }
+  },
+  "training_state": {
+    "step": 10
+  },
+  "version": 1
+}
